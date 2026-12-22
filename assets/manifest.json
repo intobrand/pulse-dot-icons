@@ -1,0 +1,813 @@
+{
+  "name": "pulse-dot-icons",
+  "display_name": "Pulse Dot Icons",
+  "version": "1.0.0",
+  "license": "Free Commercial License v1.0",
+  "iconCount": 100,
+  "viewBox": "0 0 48 48",
+  "lattice": "11x11",
+  "dotRadius": 1.62,
+  "cornerGrammar": "soft-chamfered-1cell",
+  "icons": [
+    {
+      "index": 1,
+      "slug": "anchor-port",
+      "file": "assets/icons/anchor-port.svg",
+      "dots": 40,
+      "inkPct": 14.31,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 2,
+      "slug": "aperture-shutter",
+      "file": "assets/icons/aperture-shutter.svg",
+      "dots": 75,
+      "inkPct": 26.84,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 3,
+      "slug": "atom-science",
+      "file": "assets/icons/atom-science.svg",
+      "dots": 41,
+      "inkPct": 14.67,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 4,
+      "slug": "bar-chart",
+      "file": "assets/icons/bar-chart.svg",
+      "dots": 53,
+      "inkPct": 18.97,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 5,
+      "slug": "bell-alert",
+      "file": "assets/icons/bell-alert.svg",
+      "dots": 58,
+      "inkPct": 20.76,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 6,
+      "slug": "book-open",
+      "file": "assets/icons/book-open.svg",
+      "dots": 72,
+      "inkPct": 25.76,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 7,
+      "slug": "bookmark-ribbon",
+      "file": "assets/icons/bookmark-ribbon.svg",
+      "dots": 66,
+      "inkPct": 23.62,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 8,
+      "slug": "briefcase-work",
+      "file": "assets/icons/briefcase-work.svg",
+      "dots": 70,
+      "inkPct": 25.05,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 9,
+      "slug": "calendar-date",
+      "file": "assets/icons/calendar-date.svg",
+      "dots": 68,
+      "inkPct": 24.33,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 10,
+      "slug": "camera-lens",
+      "file": "assets/icons/camera-lens.svg",
+      "dots": 69,
+      "inkPct": 24.69,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 11,
+      "slug": "cassette-deck",
+      "file": "assets/icons/cassette-deck.svg",
+      "dots": 64,
+      "inkPct": 22.9,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 12,
+      "slug": "clock-face",
+      "file": "assets/icons/clock-face.svg",
+      "dots": 64,
+      "inkPct": 22.9,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 13,
+      "slug": "cloud-sync",
+      "file": "assets/icons/cloud-sync.svg",
+      "dots": 57,
+      "inkPct": 20.4,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 14,
+      "slug": "code-brackets",
+      "file": "assets/icons/code-brackets.svg",
+      "dots": 19,
+      "inkPct": 6.8,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 15,
+      "slug": "coffee-cup",
+      "file": "assets/icons/coffee-cup.svg",
+      "dots": 57,
+      "inkPct": 20.4,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 16,
+      "slug": "compass-needle",
+      "file": "assets/icons/compass-needle.svg",
+      "dots": 59,
+      "inkPct": 21.11,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 17,
+      "slug": "credit-card",
+      "file": "assets/icons/credit-card.svg",
+      "dots": 62,
+      "inkPct": 22.19,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 18,
+      "slug": "crescent-moon",
+      "file": "assets/icons/crescent-moon.svg",
+      "dots": 52,
+      "inkPct": 18.61,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 19,
+      "slug": "crown-verified",
+      "file": "assets/icons/crown-verified.svg",
+      "dots": 62,
+      "inkPct": 22.19,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 20,
+      "slug": "cube-3d",
+      "file": "assets/icons/cube-3d.svg",
+      "dots": 76,
+      "inkPct": 27.2,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 21,
+      "slug": "database-stack",
+      "file": "assets/icons/database-stack.svg",
+      "dots": 63,
+      "inkPct": 22.54,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 22,
+      "slug": "device-pairing",
+      "file": "assets/icons/device-pairing.svg",
+      "dots": 35,
+      "inkPct": 12.52,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 23,
+      "slug": "diamond-prism",
+      "file": "assets/icons/diamond-prism.svg",
+      "dots": 64,
+      "inkPct": 22.9,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 24,
+      "slug": "dna-helix",
+      "file": "assets/icons/dna-helix.svg",
+      "dots": 33,
+      "inkPct": 11.81,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 25,
+      "slug": "download-tray",
+      "file": "assets/icons/download-tray.svg",
+      "dots": 53,
+      "inkPct": 18.97,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 26,
+      "slug": "envelope-mail",
+      "file": "assets/icons/envelope-mail.svg",
+      "dots": 64,
+      "inkPct": 22.9,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 27,
+      "slug": "eye-visibility",
+      "file": "assets/icons/eye-visibility.svg",
+      "dots": 63,
+      "inkPct": 22.54,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 28,
+      "slug": "fader-sliders",
+      "file": "assets/icons/fader-sliders.svg",
+      "dots": 42,
+      "inkPct": 15.03,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 29,
+      "slug": "film-frame",
+      "file": "assets/icons/film-frame.svg",
+      "dots": 64,
+      "inkPct": 22.9,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 30,
+      "slug": "filter-funnel",
+      "file": "assets/icons/filter-funnel.svg",
+      "dots": 54,
+      "inkPct": 19.32,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 31,
+      "slug": "fingerprint-id",
+      "file": "assets/icons/fingerprint-id.svg",
+      "dots": 46,
+      "inkPct": 16.46,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 32,
+      "slug": "flag-marker",
+      "file": "assets/icons/flag-marker.svg",
+      "dots": 59,
+      "inkPct": 21.11,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 33,
+      "slug": "flame-energy",
+      "file": "assets/icons/flame-energy.svg",
+      "dots": 64,
+      "inkPct": 22.9,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 34,
+      "slug": "flask-lab",
+      "file": "assets/icons/flask-lab.svg",
+      "dots": 63,
+      "inkPct": 22.54,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 35,
+      "slug": "folder-archive",
+      "file": "assets/icons/folder-archive.svg",
+      "dots": 69,
+      "inkPct": 24.69,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 36,
+      "slug": "gamepad-play",
+      "file": "assets/icons/gamepad-play.svg",
+      "dots": 57,
+      "inkPct": 20.4,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 37,
+      "slug": "gift-box",
+      "file": "assets/icons/gift-box.svg",
+      "dots": 58,
+      "inkPct": 20.76,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 38,
+      "slug": "globe-network",
+      "file": "assets/icons/globe-network.svg",
+      "dots": 58,
+      "inkPct": 20.76,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 39,
+      "slug": "graduation-cap",
+      "file": "assets/icons/graduation-cap.svg",
+      "dots": 61,
+      "inkPct": 21.83,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 40,
+      "slug": "hammer-build",
+      "file": "assets/icons/hammer-build.svg",
+      "dots": 38,
+      "inkPct": 13.6,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 41,
+      "slug": "headphones-audio",
+      "file": "assets/icons/headphones-audio.svg",
+      "dots": 39,
+      "inkPct": 13.96,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 42,
+      "slug": "hourglass-timer",
+      "file": "assets/icons/hourglass-timer.svg",
+      "dots": 59,
+      "inkPct": 21.11,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 43,
+      "slug": "key-access",
+      "file": "assets/icons/key-access.svg",
+      "dots": 40,
+      "inkPct": 14.31,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 44,
+      "slug": "layers-stack",
+      "file": "assets/icons/layers-stack.svg",
+      "dots": 43,
+      "inkPct": 15.39,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 45,
+      "slug": "leaf-eco",
+      "file": "assets/icons/leaf-eco.svg",
+      "dots": 54,
+      "inkPct": 19.32,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 46,
+      "slug": "lightbulb-idea",
+      "file": "assets/icons/lightbulb-idea.svg",
+      "dots": 62,
+      "inkPct": 22.19,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 47,
+      "slug": "lighthouse-beam",
+      "file": "assets/icons/lighthouse-beam.svg",
+      "dots": 51,
+      "inkPct": 18.25,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 48,
+      "slug": "lightning-bolt",
+      "file": "assets/icons/lightning-bolt.svg",
+      "dots": 36,
+      "inkPct": 12.88,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 49,
+      "slug": "link-chain",
+      "file": "assets/icons/link-chain.svg",
+      "dots": 43,
+      "inkPct": 15.39,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 50,
+      "slug": "location-pin",
+      "file": "assets/icons/location-pin.svg",
+      "dots": 61,
+      "inkPct": 21.83,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 51,
+      "slug": "lock-closed",
+      "file": "assets/icons/lock-closed.svg",
+      "dots": 73,
+      "inkPct": 26.12,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 52,
+      "slug": "lock-open",
+      "file": "assets/icons/lock-open.svg",
+      "dots": 63,
+      "inkPct": 22.54,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 53,
+      "slug": "magnet-field",
+      "file": "assets/icons/magnet-field.svg",
+      "dots": 52,
+      "inkPct": 18.61,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 54,
+      "slug": "map-folded",
+      "file": "assets/icons/map-folded.svg",
+      "dots": 64,
+      "inkPct": 22.9,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 55,
+      "slug": "medal-ribbon",
+      "file": "assets/icons/medal-ribbon.svg",
+      "dots": 63,
+      "inkPct": 22.54,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 56,
+      "slug": "megaphone-announce",
+      "file": "assets/icons/megaphone-announce.svg",
+      "dots": 60,
+      "inkPct": 21.47,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 57,
+      "slug": "mic-record",
+      "file": "assets/icons/mic-record.svg",
+      "dots": 46,
+      "inkPct": 16.46,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 58,
+      "slug": "microchip-cpu",
+      "file": "assets/icons/microchip-cpu.svg",
+      "dots": 64,
+      "inkPct": 22.9,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 59,
+      "slug": "mountain-peak",
+      "file": "assets/icons/mountain-peak.svg",
+      "dots": 65,
+      "inkPct": 23.26,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 60,
+      "slug": "music-note",
+      "file": "assets/icons/music-note.svg",
+      "dots": 38,
+      "inkPct": 13.6,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 61,
+      "slug": "paintbrush-art",
+      "file": "assets/icons/paintbrush-art.svg",
+      "dots": 34,
+      "inkPct": 12.17,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 62,
+      "slug": "paperclip-attach",
+      "file": "assets/icons/paperclip-attach.svg",
+      "dots": 32,
+      "inkPct": 11.45,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 63,
+      "slug": "pen-nib",
+      "file": "assets/icons/pen-nib.svg",
+      "dots": 60,
+      "inkPct": 21.47,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 64,
+      "slug": "piano-keys",
+      "file": "assets/icons/piano-keys.svg",
+      "dots": 64,
+      "inkPct": 22.9,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 65,
+      "slug": "podcast-waves",
+      "file": "assets/icons/podcast-waves.svg",
+      "dots": 33,
+      "inkPct": 11.81,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 66,
+      "slug": "power-plug",
+      "file": "assets/icons/power-plug.svg",
+      "dots": 46,
+      "inkPct": 16.46,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 67,
+      "slug": "price-tag",
+      "file": "assets/icons/price-tag.svg",
+      "dots": 56,
+      "inkPct": 20.04,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 68,
+      "slug": "puzzle-piece",
+      "file": "assets/icons/puzzle-piece.svg",
+      "dots": 58,
+      "inkPct": 20.76,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 69,
+      "slug": "rainbow-arc",
+      "file": "assets/icons/rainbow-arc.svg",
+      "dots": 44,
+      "inkPct": 15.75,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 70,
+      "slug": "receipt-bill",
+      "file": "assets/icons/receipt-bill.svg",
+      "dots": 75,
+      "inkPct": 26.84,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 71,
+      "slug": "refresh-loop",
+      "file": "assets/icons/refresh-loop.svg",
+      "dots": 44,
+      "inkPct": 15.75,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 72,
+      "slug": "rocket-launch",
+      "file": "assets/icons/rocket-launch.svg",
+      "dots": 48,
+      "inkPct": 17.18,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 73,
+      "slug": "router-signal",
+      "file": "assets/icons/router-signal.svg",
+      "dots": 52,
+      "inkPct": 18.61,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 74,
+      "slug": "satellite-dish",
+      "file": "assets/icons/satellite-dish.svg",
+      "dots": 35,
+      "inkPct": 12.52,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 75,
+      "slug": "scissors-cut",
+      "file": "assets/icons/scissors-cut.svg",
+      "dots": 31,
+      "inkPct": 11.09,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 76,
+      "slug": "server-rack",
+      "file": "assets/icons/server-rack.svg",
+      "dots": 70,
+      "inkPct": 25.05,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 77,
+      "slug": "share-nodes",
+      "file": "assets/icons/share-nodes.svg",
+      "dots": 30,
+      "inkPct": 10.74,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 78,
+      "slug": "shield-check",
+      "file": "assets/icons/shield-check.svg",
+      "dots": 61,
+      "inkPct": 21.83,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 79,
+      "slug": "shopping-bag",
+      "file": "assets/icons/shopping-bag.svg",
+      "dots": 72,
+      "inkPct": 25.76,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 80,
+      "slug": "signal-beacon",
+      "file": "assets/icons/signal-beacon.svg",
+      "dots": 42,
+      "inkPct": 15.03,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 81,
+      "slug": "snowflake-cold",
+      "file": "assets/icons/snowflake-cold.svg",
+      "dots": 41,
+      "inkPct": 14.67,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 82,
+      "slug": "sound-wave",
+      "file": "assets/icons/sound-wave.svg",
+      "dots": 31,
+      "inkPct": 11.09,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 83,
+      "slug": "sparkles-ai",
+      "file": "assets/icons/sparkles-ai.svg",
+      "dots": 36,
+      "inkPct": 12.88,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 84,
+      "slug": "speaker-volume",
+      "file": "assets/icons/speaker-volume.svg",
+      "dots": 39,
+      "inkPct": 13.96,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 85,
+      "slug": "tent-camp",
+      "file": "assets/icons/tent-camp.svg",
+      "dots": 37,
+      "inkPct": 13.24,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 86,
+      "slug": "terminal-prompt",
+      "file": "assets/icons/terminal-prompt.svg",
+      "dots": 40,
+      "inkPct": 14.31,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 87,
+      "slug": "thermometer-temp",
+      "file": "assets/icons/thermometer-temp.svg",
+      "dots": 46,
+      "inkPct": 16.46,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 88,
+      "slug": "toggle-switch",
+      "file": "assets/icons/toggle-switch.svg",
+      "dots": 43,
+      "inkPct": 15.39,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 89,
+      "slug": "tree-pine",
+      "file": "assets/icons/tree-pine.svg",
+      "dots": 51,
+      "inkPct": 18.25,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 90,
+      "slug": "trophy-award",
+      "file": "assets/icons/trophy-award.svg",
+      "dots": 69,
+      "inkPct": 24.69,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 91,
+      "slug": "tv-screen",
+      "file": "assets/icons/tv-screen.svg",
+      "dots": 44,
+      "inkPct": 15.75,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 92,
+      "slug": "umbrella-rain",
+      "file": "assets/icons/umbrella-rain.svg",
+      "dots": 40,
+      "inkPct": 14.31,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 93,
+      "slug": "upload-tray",
+      "file": "assets/icons/upload-tray.svg",
+      "dots": 32,
+      "inkPct": 11.45,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 94,
+      "slug": "usb-drive",
+      "file": "assets/icons/usb-drive.svg",
+      "dots": 63,
+      "inkPct": 22.54,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 95,
+      "slug": "video-camcorder",
+      "file": "assets/icons/video-camcorder.svg",
+      "dots": 60,
+      "inkPct": 21.47,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 96,
+      "slug": "wallet-cash",
+      "file": "assets/icons/wallet-cash.svg",
+      "dots": 61,
+      "inkPct": 21.83,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 97,
+      "slug": "water-drop",
+      "file": "assets/icons/water-drop.svg",
+      "dots": 55,
+      "inkPct": 19.68,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 98,
+      "slug": "wifi-pulse",
+      "file": "assets/icons/wifi-pulse.svg",
+      "dots": 30,
+      "inkPct": 10.74,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 99,
+      "slug": "wind-breeze",
+      "file": "assets/icons/wind-breeze.svg",
+      "dots": 31,
+      "inkPct": 11.09,
+      "viewBox": "0 0 48 48"
+    },
+    {
+      "index": 100,
+      "slug": "wrench-tool",
+      "file": "assets/icons/wrench-tool.svg",
+      "dots": 34,
+      "inkPct": 12.17,
+      "viewBox": "0 0 48 48"
+    }
+  ]
+}

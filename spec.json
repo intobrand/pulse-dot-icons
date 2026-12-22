@@ -1,0 +1,72 @@
+{
+  "name": "pulse-dot-icons",
+  "display_name": "Pulse Dot Icons",
+  "title": "Pulse Dot Icons",
+  "version": "1.0.0",
+  "viewBox": "0 0 48 48",
+  "canvasSize": 48,
+  "safeInset": 2.0,
+  "lattice": {
+    "rows": 11,
+    "cols": 11,
+    "pitch": 4.0,
+    "origin": 4.0,
+    "centerIndex": 5,
+    "centerCoord": 24.0
+  },
+  "dot": {
+    "shape": "circle",
+    "radius": 1.62,
+    "diameter": 3.24,
+    "clearGap": 0.76,
+    "uniformOnly": true
+  },
+  "color": {
+    "mode": "monochrome-currentColor",
+    "supportsLightDark": true,
+    "recommendedLight": {
+      "bg": "#FFFFFF",
+      "fg": "#111317"
+    },
+    "recommendedDark": {
+      "bg": "#0D0F12",
+      "fg": "#F4F6F8"
+    },
+    "recommendedAccent": {
+      "bg": "#0D0F12",
+      "fg": "#FF4D1A"
+    }
+  },
+  "opticalBalance": {
+    "primarySpanCells": [
+      9,
+      11
+    ],
+    "solidInkPctRange": [
+      18.0,
+      27.0
+    ],
+    "openInkPctRange": [
+      10.0,
+      17.5
+    ],
+    "enforceBilateralSymmetryWhenSymmetric": true,
+    "enforceVerticalNegativeSpaceCentering": true,
+    "cornerGrammar": "soft-chamfered-1cell",
+    "dotInkContributionPct": 0.358
+  },
+  "audit": {
+    "mode": "solid",
+    "safeInset": 2.0,
+    "strict": true
+  },
+  "iconCount": 100,
+  "surfaces": {
+    "light": {
+      "fg": "#151515"
+    },
+    "dark": {
+      "fg": "#ffffff"
+    }
+  }
+}
