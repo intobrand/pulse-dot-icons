@@ -1,38 +1,25 @@
-# Pulse Dot Icons (v1.0.0)
+# Pulse Dot Icons
 
-[Preview Pulse Dot Icons](https://intobrand.design/icons/pulse-dot) · 100 designs · v1.0.0
+Product v1.0.0 · 100 designs · [Preview the collection](https://intobrand.design/icons/pulse-dot) · [Download all 100 designs](https://intobrand.design/pulse-dot-assets.zip)
 
-Install this skill:
+Build an icon on the 11 × 11 dot lattice. Check the negative spaces and optical balance against the eight examples before changing the ink color.
+
+## Install the design skill
 
 ```sh
 npx skills add intobrand/pulse-dot-icons
 ```
 
-Commercial end use is allowed under the [intobrand Free Commercial License](LICENSE.txt). Do not resell or redistribute the files as a standalone asset pack.
+Open [SKILL.md](SKILL.md) with your concept, target size and output folder. The installation includes the [style specification](spec.json) and [indexed resources](skill-resources.json). Download the finished collection separately from intobrand.design.
 
-A commercial, sculptural **100-icon** circular dot-matrix icon system engineered on an **11x11 odd-symmetry lattice** (`48x48` viewBox, uniform `r="1.62"` circles, Soft Chamfered corner grammar, `currentColor` monochrome).
+## Check the examples
 
-## Directory Structure
+Run from the Skill root. Replace examples with your own output directory to check a new design.
 
-```text
-pulse-dot-icons/
-├── SKILL.md                       # Complete 7-law style grammar and authoring guide
-├── README.md                      # Quick overview and usage guide
-├── spec.json                      # Machine-readable lattice and optical tokens
-├── assets/
-│   ├── keyline-grid-48px.svg      # 11x11 optical keyline grid template
-│   └── icons/                     # 100 production-ready monochrome SVG icons
-├── examples/                      # 8 approved anchor icons (pure SVG)
-└── scripts/
-    └── icon_audit.py              # Zero-dependency SVG verification script
+```sh
+python3 scripts/icon_audit.py examples --mode solid --safe-inset 2.0 --strict
 ```
 
-## Quick Start
+## License
 
-1. Drop any `.svg` from `assets/icons/` directly into your web app, React/Vue component, or vector editor.
-2. Icons inherit `currentColor` automatically—switch seamlessly between light, dark, and brand accent surfaces.
-3. To generate new matching icons, load `SKILL.md` and validate each export with:
-
-```bash
-python3 scripts/icon_audit.py assets/icons --mode solid --safe-inset 2.0 --strict
-```
+See [LICENSE.txt](LICENSE.txt) for commercial use and redistribution terms. Showcase banners and editable layouts are excluded.

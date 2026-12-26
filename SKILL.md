@@ -48,7 +48,7 @@ Author bold, modern circular dot-matrix icons engineered on a **48x48 viewBox** 
 </svg>
 ```
 
-Use `examples/` (8 anchor icons) and `assets/keyline-grid-48px.svg` as your structural references when creating new icons.
+Use `examples/` (8 anchor icons) and `presets/keyline-grid-48px.svg` as your structural references when creating new icons.
 
 ## 4. Verification Checklist
 

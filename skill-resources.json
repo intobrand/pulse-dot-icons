@@ -1,0 +1,105 @@
+{
+  "name": "pulse-dot-icons",
+  "version": "1.0.0",
+  "scope": "All Skill files except this index, relative to SKILL.md",
+  "files": [
+    {
+      "id": "resource:LICENSE.txt",
+      "path": "LICENSE.txt",
+      "media_type": "text/plain",
+      "bytes": 1075,
+      "sha256": "4ca992492465905941b610a14e6c715cca6f78ce10d2ff57c3d5a56bed60d067"
+    },
+    {
+      "id": "resource:README.md",
+      "path": "README.md",
+      "media_type": "text/markdown",
+      "bytes": 1029,
+      "sha256": "59e1cc1cb330f6ee39693f1e0ed414e42b5b15a15365b89c3cd508805c1640b3"
+    },
+    {
+      "id": "resource:SKILL.md",
+      "path": "SKILL.md",
+      "media_type": "text/markdown",
+      "bytes": 4676,
+      "sha256": "75af19e71fc27c2d427aae5210baf4425d0b390747f440b91bfbe61c62f360d1"
+    },
+    {
+      "id": "resource:examples/cloud-sync.svg",
+      "path": "examples/cloud-sync.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 2209,
+      "sha256": "476f87c71cb44b898524548e6bd0613ce2435d20fcbaca415faae9aa6d1166bb"
+    },
+    {
+      "id": "resource:examples/diamond-prism.svg",
+      "path": "examples/diamond-prism.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 2457,
+      "sha256": "0216b0432637f844fa704474a42b72c67ceb98b7a1d2a4c376664c7004f679a6"
+    },
+    {
+      "id": "resource:examples/fader-sliders.svg",
+      "path": "examples/fader-sliders.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 1647,
+      "sha256": "ec88628c1b285cbe3ef17cca7382397ed79b45f5131bea7d1339f3d1c94d20d3"
+    },
+    {
+      "id": "resource:examples/hourglass-timer.svg",
+      "path": "examples/hourglass-timer.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 2276,
+      "sha256": "5f96ed0ea7cc8ca723bd6051041fe16344335600a5fb7fad3283c7ebc5327e5b"
+    },
+    {
+      "id": "resource:examples/location-pin.svg",
+      "path": "examples/location-pin.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 2352,
+      "sha256": "98224756e0d22b16925667d6fbb767d212911e0f77f8bce5f3c274636c533c6f"
+    },
+    {
+      "id": "resource:examples/shield-check.svg",
+      "path": "examples/shield-check.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 2356,
+      "sha256": "a1c17c12340445e666b060014daa5abcdfb74d4d7526a7d608797650b166778a"
+    },
+    {
+      "id": "resource:examples/signal-beacon.svg",
+      "path": "examples/signal-beacon.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 1655,
+      "sha256": "61cedb8a6bd3ed3037e5db581b8e33e9128cf458d8434c8be7f3b9340eb445fa"
+    },
+    {
+      "id": "resource:examples/sound-wave.svg",
+      "path": "examples/sound-wave.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 1253,
+      "sha256": "6fee4e9a2ec32cfb61ad97ec55081023545c07f37287147c03b879b153673232"
+    },
+    {
+      "id": "resource:presets/keyline-grid-48px.svg",
+      "path": "presets/keyline-grid-48px.svg",
+      "media_type": "image/svg+xml",
+      "bytes": 6969,
+      "sha256": "248f5bf74b7b7bb7529075ad862e03abbf2426a96dbc13cb1df9a8b7d7f4c5d5"
+    },
+    {
+      "id": "resource:scripts/icon_audit.py",
+      "path": "scripts/icon_audit.py",
+      "media_type": "text/x-python",
+      "bytes": 32526,
+      "sha256": "8fc4115cfaf54834f1b3fdfa5b752ebd14ed0633a0ddcfd0ebe943e6bf0b2d73"
+    },
+    {
+      "id": "resource:spec.json",
+      "path": "spec.json",
+      "media_type": "application/json",
+      "bytes": 1348,
+      "sha256": "db4d0034bb8ea466039ded3899b9e42b50b36ed611f9d7dfe1d1c7be728fc8b9"
+    }
+  ]
+}
